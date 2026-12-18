@@ -1,4 +1,11 @@
 notable: 
+    - title: Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in <i>Staphylococcus aureus</i>
+      authors : <b>David S. Dooley</b> and Cong T. Trinh
+      pdf : https://www.nature.com/articles/s44259-026-00293-6
+      journal: npj Antimicrobials & Resistance (2026)
+      image : /images/CotargetingHighlightSlide.jpeg
+      id : cotargeting-2026
+
     - title:  Proteome Reallocation Reveals Dynamics and Mechanisms of Phage Infection and Defense in <i>Staphylococcus aureus</i>
       authors : <b>David Dooley</b>, Dana L. Carper, Richard J. Giannone, and Cong T. Trinh
       pdf : /papers/proteomics.pdf
@@ -20,6 +27,13 @@ notable:
       image : /images/casper.jpg
       id : as;dlfjal;sdjf
 papers:
+    - title: Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in <i>Staphylococcus aureus</i>
+      authors : <b>David S. Dooley</b> and Cong T. Trinh
+      pdf : https://www.nature.com/articles/s44259-026-00293-6
+      journal: npj Antimicrobials & Resistance (2026)
+      image : /images/CotargetingHighlightSlide.jpeg
+      id : cotargeting-2026
+
     - title:  Proteome Reallocation Reveals Dynamics and Mechanisms of Phage Infection and Defense in <i>Staphylococcus aureus</i>
       authors : <b>David Dooley</b>, Dana L. Carper, Richard J. Giannone, and Cong T. Trinh
       pdf : /papers/proteomics.pdf
