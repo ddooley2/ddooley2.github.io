@@ -1,27 +1,27 @@
 notable: 
     - title: Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in <i>Staphylococcus aureus</i>
       authors : <b>David S. Dooley</b> and Cong T. Trinh
-      pdf : https://www.nature.com/articles/s44259-026-00293-6
-      journal: npj Antimicrobials & Resistance (2026)
+      pdf : /papers/cotargeting.pdf
+      journal: npj Antimicrobials & Resistance
       image : /images/CotargetingHighlightSlide.jpeg
       id : cotargeting-2026
 
     - title:  Proteome Reallocation Reveals Dynamics and Mechanisms of Phage Infection and Defense in <i>Staphylococcus aureus</i>
-      authors : <b>David Dooley</b>, Dana L. Carper, Richard J. Giannone, and Cong T. Trinh
+      authors : <b>David S. Dooley</b>, Dana L. Carper, Richard J. Giannone, and Cong T. Trinh
       pdf : /papers/proteomics.pdf
       journal: bioRxiv 
       image : /images/proteomics.png
       id : aasdfj
 
     - title: Expanded genome and proteome reallocation in a novel, robust <i>Bacillus coagulans</i> strain capable of utilizing pentose and hexose sugars
-      authors : <b>David Dooley</b>, Seunghyun Ryu, Richard J. Giannone, Jackson Edwards, Bruce S. Dien, Patricia J. Slininger, and Cong T. Trinh
+      authors : <b>David S. Dooley</b>, Seunghyun Ryu, Richard J. Giannone, Jackson Edwards, Bruce S. Dien, Patricia J. Slininger, and Cong T. Trinh
       pdf : /papers/bco.pdf
       journal: mSystems
       image : /images/bco.png
       id : aasdfj
 
     - title: "CASPER: An Integrated Software Platform for Rapid Development of CRISPR Tools"
-      authors : Brian Mendoza*, Tannery Fry*, <b>David Dooley*</b>, Josh Herman, and Cong T. Trinh (* = equal contribution)
+      authors : Brian Mendoza*, Tannery Fry*, <b>David S. Dooley*</b>, Josh Herman, and Cong T. Trinh (* = equal contribution)
       pdf : /papers/casper.pdf
       journal: CRISPR Journal 
       image : /images/casper.jpg
@@ -29,34 +29,34 @@ notable:
 papers:
     - title: Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in <i>Staphylococcus aureus</i>
       authors : <b>David S. Dooley</b> and Cong T. Trinh
-      pdf : https://www.nature.com/articles/s44259-026-00293-6
-      journal: npj Antimicrobials & Resistance (2026)
+      pdf : /papers/cotargeting.pdf
+      journal: npj Antimicrobials & Resistance
       image : /images/CotargetingHighlightSlide.jpeg
       id : cotargeting-2026
 
     - title:  Proteome Reallocation Reveals Dynamics and Mechanisms of Phage Infection and Defense in <i>Staphylococcus aureus</i>
-      authors : <b>David Dooley</b>, Dana L. Carper, Richard J. Giannone, and Cong T. Trinh
+      authors : <b>David S. Dooley</b>, Dana L. Carper, Richard J. Giannone, and Cong T. Trinh
       pdf : /papers/proteomics.pdf
       journal: bioRxiv 
       image : /images/proteomics.png
       id : aasdfj
 
     - title: Expanded genome and proteome reallocation in a novel, robust <i>Bacillus coagulans</i> strain capable of utilizing pentose and hexose sugars
-      authors : <b>David Dooley</b>, Seunghyun Ryu, Richard J. Giannone, Jackson Edwards, Bruce S. Dien, Patricia J. Slininger, and Cong T. Trinh
+      authors : <b>David S. Dooley</b>, Seunghyun Ryu, Richard J. Giannone, Jackson Edwards, Bruce S. Dien, Patricia J. Slininger, and Cong T. Trinh
       pdf : /papers/bco.pdf
       journal: mSystems
       image : /images/bco.png
       id : aasdfj
 
     - title: "CASPER: An Integrated Software Platform for Rapid Development of CRISPR Tools"
-      authors : Brian Mendoza*, Tannery Fry*, <b>David Dooley*</b>, Josh Herman, and Cong T. Trinh (* = equal contribution)
+      authors : Brian Mendoza*, Tannery Fry*, <b>David S. Dooley*</b>, Josh Herman, and Cong T. Trinh (* = equal contribution)
       pdf : /papers/casper.pdf
       journal: CRISPR Journal 
       image : /images/casper.jpg
       id : as;dlfjal;sdjf
 
     - title: Gene Coexpression Connectivity Predicts Gene Targets Underlying High Ionic-Liquid Tolerance in <i>Yarrowia lipolytica</i>
-      authors : Caleb Walker, Seunghyun Ryu, Sergio Garcia, <b>David Dooley</b>, Brian Mendoza, and Cong T. Trinh
+      authors : Caleb Walker, Seunghyun Ryu, Sergio Garcia, <b>David S. Dooley</b>, Brian Mendoza, and Cong T. Trinh
       pdf : /papers/IL_paper.pdf
       journal: mSystems
       image : 
